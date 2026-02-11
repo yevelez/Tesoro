@@ -1,0 +1,4 @@
+Axel|457|MEDIO|0|false
+Jugador|155|FACIL|17|false
+Yeiko|288|DIFICIL|2|false
+Jhon|161|FACIL|31|false
